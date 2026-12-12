@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large source PDFs (re-download using docs/data_sources.md)
+data/raw/reports/*.pdf
+# Raw text dumps from extraction debugging
+data/interim/text_dumps/
