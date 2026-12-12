@@ -106,8 +106,8 @@ _To be completed._
 
 ## Author
 
-**Sameera** · Undergraduate, B.Sc. (Hons) Management Information Technology, University of Kelaniya
-LinkedIn: _add link_ · Portfolio: _add link_ · Email: _add email_
+**Sameera Ekanayaka** · Undergraduate, B.Sc. (Hons) Management and Information Technology, University of Kelaniya
+LinkedIn: https://www.linkedin.com/in/sameera-ekanayaka/ · Portfolio: _add link_ · Email: sameeraekanayaka882@gmail.com
 
 ## Data attribution
 
